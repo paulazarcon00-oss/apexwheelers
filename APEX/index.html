@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX WHEELERS | Second-Hand Heavy Trucks</title>
+  <meta name="description" content="Road-tested second-hand heavy trucks inspected and ready for deployment. Direct yard access in Calabarzon & Metro Manila with 100% verified OR/CR." />
+  <link rel="canonical" href="https://apexwheelers.com/" />
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Apex Wheelers" />
+  <meta property="og:url" content="https://apexwheelers.com/" />
+  <meta property="og:title" content="APEX WHEELERS | Second-Hand Heavy Trucks" />
+  <meta property="og:description" content="Direct yard clearance for 6-Wheeler, 10-Wheeler, Tractor Heads, and Wing Vans. 100% verified OR/CR documents." />
+  <meta property="og:image" content="https://apexwheelers.com/fleetsupply.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://apexwheelers.com/" />
+  <meta name="twitter:title" content="APEX WHEELERS | Second-Hand Heavy Trucks" />
+  <meta name="twitter:description" content="Direct yard clearance for 6-Wheeler, 10-Wheeler, Tractor Heads, and Wing Vans. 100% verified OR/CR documents." />
+  <meta name="twitter:image" content="https://apexwheelers.com/fleetsupply.jpg" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0D0D0D',
+              card: '#161616',
+              border: '#262626',
+              orange: '#FF6B00',
+              orangeHover: '#E55F00',
+              gray: '#E5E5E5',
+              muted: '#9CA3AF',
+            }
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0D0D0D;
+      color: #FFFFFF;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display {
+      font-family: 'Anton', sans-serif;
+      letter-spacing: 0.02em;
+    }
+    .unit-card {
+      border-color: rgba(255, 107, 0, 0.32);
+      box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.7), 0 0 14px -2px rgba(255, 107, 0, 0.16);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .unit-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 107, 0, 0.65);
+      box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.8), 0 0 18px -2px rgba(255, 107, 0, 0.26);
+    }
+    .truck-cutout {
+      filter: drop-shadow(0 14px 16px rgba(0, 0, 0, 0.85));
+      transition: transform 0.3s ease;
+    }
+    .unit-card:hover .truck-cutout {
+      transform: scale(1.03);
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0D0D0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #262626;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF6B00;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-orange selection:text-brand-black">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-brand-black/95 backdrop-blur border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+      <!-- Brand Logo Leveled with Brand Name -->
+      <a href="#" class="flex items-center gap-4 group">
+        <img src="apexlogo.png" alt="Apex Wheelers Logo" class="h-16 w-auto object-contain shrink-0" />
+        <div class="flex flex-col justify-center">
+          <span class="font-display text-3xl sm:text-4xl tracking-wider text-white block leading-none">APEX WHEELERS</span>
+          <span class="text-[11px] font-semibold tracking-[0.28em] text-brand-muted uppercase block mt-1">Heavy Trucks</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-widest uppercase text-brand-muted">
+        <a href="#inventory" class="hover:text-white transition">Wave 1 Units</a>
+        <a href="#why-apex" class="hover:text-white transition">Why Apex</a>
+        <a href="#viewing" class="hover:text-white transition">Yard Viewing</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="flex items-center gap-3">
+        <a href="#viewing" class="bg-brand-orange hover:bg-brand-orangeHover text-brand-black font-bold text-xs uppercase tracking-wider px-5 py-3.5 rounded-lg transition">
+          Book Viewing
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-10 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold tracking-widest uppercase text-brand-muted mb-6">
+      <span>Corporate Fleet Direct Clearance</span>
+      <span class="text-brand-orange">● Calabarzon &amp; Metro Manila Yard</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+      <!-- Left Main Copy -->
+      <div class="lg:col-span-7 bg-brand-card border border-brand-border rounded-2xl p-8 sm:p-12 flex flex-col justify-between">
+        <div>
+          <span class="inline-block bg-brand-black border border-brand-border text-brand-orange text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-md mb-6">
+            Direct Yard Access • Zero Middlemen
+          </span>
+          <h1 class="font-display text-5xl sm:text-7xl text-white uppercase leading-[0.95] mb-6">
+            HEAVY TRUCKS.<br />
+            <span class="text-brand-orange">ONE UNIT AT A TIME.</span>
+          </h1>
+          <p class="text-brand-muted text-base sm:text-lg max-w-xl leading-relaxed mb-8">
+            Road-tested second-hand heavy trucks inspected and ready for deployment. Built for logistics operators, cargo subcontractors, freight forwarders, and contractors who need reliable units without brand-new overhead.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#inventory" class="bg-brand-orange hover:bg-brand-orangeHover text-brand-black font-bold text-sm uppercase tracking-wider px-7 py-4 rounded-xl transition">
+            Browse Wave 1 Units
+          </a>
+          <button onclick="openInquiryModal('General Fleet Inquiry')" class="bg-transparent hover:bg-white/5 text-white border border-white/30 font-semibold text-sm uppercase tracking-wider px-7 py-4 rounded-xl transition">
+            Request Full Spec Sheet
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Visual Card -->
+      <div class="lg:col-span-5 bg-brand-card border border-brand-border rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-muted">Active Fleet Supply</span>
+          <span class="text-xs font-bold uppercase tracking-widest bg-brand-orange text-brand-black px-2.5 py-1 rounded">Wave 1 Live</span>
+        </div>
+
+        <div class="my-6 bg-brand-black rounded-xl border border-brand-border overflow-hidden flex flex-col">
+          <div class="w-full h-56 overflow-hidden">
+            <img src="fleetsupply.jpg" alt="Apex Wheelers Active Fleet Supply" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="py-3 px-4 border-t border-brand-border text-center">
+            <p class="text-[11px] font-semibold text-brand-muted tracking-wider uppercase">10-Wheeler • 12-Wheeler • Tractor Heads • Wing Vans</p>
+          </div>
+        </div>
+
+        <div class="border-t border-brand-border pt-4 flex items-center justify-between text-xs text-brand-muted">
+          <span>Open Yard Inspections</span>
+          <span class="text-white font-semibold">By Appointment Only</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bento Metric Strip -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
+      <div class="bg-brand-orange text-brand-black rounded-2xl p-6">
+        <div class="font-display text-5xl leading-none">137</div>
+        <div class="text-xs font-bold uppercase tracking-wider mt-2">Unique Fleet Units</div>
+        <p class="text-xs text-brand-black/80 mt-1">Released in curated waves of 8–10 units</p>
+      </div>
+
+      <div class="bg-brand-card border border-brand-border rounded-2xl p-6">
+        <div class="font-display text-5xl text-white leading-none">49</div>
+        <div class="text-xs font-bold uppercase tracking-wider text-brand-orange mt-2">2016 to 2019 Models</div>
+        <p class="text-xs text-brand-muted mt-1">High-demand workhorse configurations</p>
+      </div>
+
+      <div class="bg-brand-card border border-brand-border rounded-2xl p-6">
+        <div class="font-display text-5xl text-white leading-none">15+</div>
+        <div class="text-xs font-bold uppercase tracking-wider text-brand-orange mt-2">2020 &amp; Newer Units</div>
+        <p class="text-xs text-brand-muted mt-1">Late-model fleet units with full records</p>
+      </div>
+
+      <div class="bg-brand-gray text-brand-black rounded-2xl p-6 flex flex-col justify-between">
+        <div class="font-display text-3xl leading-tight uppercase">100% Verified Docs</div>
+        <p class="text-xs text-brand-black/80 mt-2 font-medium">Confirmed OR/CR status before any unit goes live.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave 1 Inventory Section (3 Columns Horizontal + Vertical Infinite Scroll) -->
+  <section id="inventory" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-brand-border">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">Lead Units • Ready for Yard Viewing</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-white uppercase mt-2">Wave 1 Featured Inventory</h2>
+        <p id="inventory-counter" class="text-xs text-brand-muted mt-2 tracking-wider uppercase">Showing 6 of 30 units</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap gap-2" id="filter-buttons">
+        <button onclick="setFilter('all', this)" class="filter-btn active bg-brand-orange text-brand-black font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg transition">
+          All Units (30)
+        </button>
+        <button onclick="setFilter('6-wheeler', this)" class="filter-btn bg-brand-card text-brand-muted hover:text-white border border-brand-border font-semibold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg transition">
+          6-Wheeler
+        </button>
+        <button onclick="setFilter('10-wheeler', this)" class="filter-btn bg-brand-card text-brand-muted hover:text-white border border-brand-border font-semibold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg transition">
+          10-Wheeler
+        </button>
+        <button onclick="setFilter('tractor', this)" class="filter-btn bg-brand-card text-brand-muted hover:text-white border border-brand-border font-semibold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg transition">
+          Tractor Head
+        </button>
+        <button onclick="setFilter('wingvan', this)" class="filter-btn bg-brand-card text-brand-muted hover:text-white border border-brand-border font-semibold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg transition">
+          Wing Van
+        </button>
+      </div>
+    </div>
+
+    <!-- 3-Column Horizontal Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="units-grid"></div>
+
+    <!-- Infinite Scroll Sentinel & Status -->
+    <div id="scroll-sentinel" class="mt-10 py-6 flex flex-col items-center justify-center text-center">
+      <div id="scroll-loader" class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-brand-orange">
+        <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+        <span>Scroll down to load more trucks...</span>
+      </div>
+      <p id="scroll-end-msg" class="hidden text-xs font-semibold uppercase tracking-widest text-brand-muted">
+        ● All matching units loaded
+      </p>
+    </div>
+  </section>
+
+  <!-- Why Apex Section -->
+  <section id="why-apex" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-brand-border">
+    <div class="mb-10">
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">The Apex Standard</span>
+      <h2 class="font-display text-4xl sm:text-5xl text-white uppercase mt-2">Why Fleet Buyers Trust Apex Wheelers</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-brand-orange text-brand-black rounded-2xl p-7 flex flex-col justify-between">
+        <span class="font-display text-2xl">01</span>
+        <div class="mt-8">
+          <h3 class="font-display text-2xl uppercase mb-2">No False Claims</h3>
+          <p class="text-xs leading-relaxed font-medium text-brand-black/85">
+            Zero guesswork on paperwork, liens, or mechanical condition. Every listed specification is verified directly against fleet records.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between">
+        <span class="font-display text-2xl text-brand-orange">02</span>
+        <div class="mt-8">
+          <h3 class="font-display text-2xl text-white uppercase mb-2">Protected Identifiers</h3>
+          <p class="text-xs leading-relaxed text-brand-muted">
+            Plate, chassis, and engine numbers are shared privately with verified buyers upon inquiry to prevent cloning and fraud.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between">
+        <span class="font-display text-2xl text-brand-orange">03</span>
+        <div class="mt-8">
+          <h3 class="font-display text-2xl text-white uppercase mb-2">Safe Yard Visits</h3>
+          <p class="text-xs leading-relaxed text-brand-muted">
+            Every inspection is scheduled with an official gate pass and an assigned account officer ready at the yard.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-brand-gray text-brand-black rounded-2xl p-7 flex flex-col justify-between">
+        <span class="font-display text-2xl">04</span>
+        <div class="mt-8">
+          <h3 class="font-display text-2xl uppercase mb-2">Direct Payment</h3>
+          <p class="text-xs leading-relaxed font-medium text-brand-black/85">
+            All payments and ownership transfers are settled directly with the fleet owner—transparent and clean from start to finish.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yard Viewing Booking Section -->
+  <section id="viewing" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-brand-border">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-brand-card border border-brand-border rounded-3xl p-8 sm:p-12">
+      <div class="lg:col-span-6">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">Schedule an On-Site Inspection</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-white uppercase mt-2 mb-4">
+          Inspect Your Next Truck In Person.
+        </h2>
+        <p class="text-brand-muted text-sm leading-relaxed mb-6">
+          Bring your mechanic, inspect the engine and chassis on-site, and verify the documents with our yard officer. Tell us which unit you want to see and we’ll prepare your gate pass.
+        </p>
+
+        <div class="space-y-3 text-xs text-white">
+          <div class="flex items-center gap-3">
+            <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+            <span><strong>Industrial Corridor Coverage:</strong> Laguna, Cavite, Batangas, Bulacan, Pampanga &amp; Metro Manila</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+            <span><strong>Viewing Hours:</strong> Monday – Saturday, 8:30 AM – 4:30 PM (By Appointment)</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+            <span><strong>Package Deals:</strong> Available for buyers acquiring 2 to 3+ units</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 bg-brand-black border border-brand-border rounded-2xl p-6 sm:p-8">
+        <form id="viewing-form" onsubmit="handleBookingSubmit(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Full Name / Company</label>
+            <input type="text" required placeholder="e.g. Juan Dela Cruz — JD Logistics" class="w-full bg-brand-card border border-brand-border focus:border-brand-orange rounded-xl px-4 py-3 text-sm text-white outline-none transition" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Mobile / Viber Number</label>
+              <input type="tel" required placeholder="09XX XXX XXXX" class="w-full bg-brand-card border border-brand-border focus:border-brand-orange rounded-xl px-4 py-3 text-sm text-white outline-none transition" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Units Needed</label>
+              <select class="w-full bg-brand-card border border-brand-border focus:border-brand-orange rounded-xl px-4 py-3 text-sm text-white outline-none transition">
+                <option>1 Unit</option>
+                <option>2 – 3 Units</option>
+                <option>4+ Fleet Package</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Preferred Unit or Configuration</label>
+            <input type="text" id="selected-unit-input" placeholder="e.g. Unit #APX-01 or 10-Wheeler Wing Van" class="w-full bg-brand-card border border-brand-border focus:border-brand-orange rounded-xl px-4 py-3 text-sm text-white outline-none transition" />
+          </div>
+
+          <button type="submit" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-brand-black font-bold text-xs uppercase tracking-widest py-4 rounded-xl transition mt-2">
+            Request Gate Pass &amp; Specs
+          </button>
+          <p id="booking-feedback" class="hidden text-xs text-brand-orange font-semibold text-center pt-2">
+            ✓ Request logged! Our sales lead will message you shortly with confirmed specs and your gate pass schedule.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-brand-border py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-xs text-brand-muted flex flex-col sm:flex-row items-center justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <img src="apexlogo.png" alt="Apex Wheelers Logo" class="h-10 w-auto object-contain" />
+      <span class="font-display text-xl text-white tracking-wider">APEX WHEELERS</span>
+      <span>•</span>
+      <a href="https://apexwheelers.com" class="text-brand-orange hover:underline font-semibold">apexwheelers.com</a>
+    </div>
+    <div>
+      © 2026 Apex Wheelers Heavy Trucks. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- Quick Unit Inquiry Modal -->
+  <div id="inquiry-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-brand-card border border-brand-border rounded-2xl max-w-md w-full p-6 sm:p-8 relative">
+      <button onclick="closeInquiryModal()" class="absolute top-5 right-5 text-brand-muted hover:text-white text-lg font-bold">✕</button>
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">Direct Unit Inquiry</span>
+      <h3 id="modal-unit-title" class="font-display text-2xl text-white uppercase mt-1 mb-4">Unit Details</h3>
+      <p class="text-xs text-brand-muted mb-5">
+        Enter your contact details below to receive the confirmed OR/CR status, full engine/chassis identifiers, and gate pass availability.
+      </p>
+      <form onsubmit="handleModalSubmit(event)" class="space-y-4">
+        <input type="text" required placeholder="Your Name / Company" class="w-full bg-brand-black border border-brand-border focus:border-brand-orange rounded-xl px-4 py-3 text-sm text-white outline-none" />
+        <input type="tel" required placeholder="Mobile / Viber Number" class="w-full bg-brand-black border border-brand-border focus:border-brand-orange rounded-xl px-4 py-3 text-sm text-white outline-none" />
+        <button type="submit" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-brand-black font-bold text-xs uppercase tracking-widest py-3.5 rounded-xl transition">
+          Send Confirmed Specs
+        </button>
+      </form>
+      <p id="modal-feedback" class="hidden text-xs text-brand-orange font-semibold text-center mt-4">
+        ✓ Inquiry received! Sending unit details shortly.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // 30 Fleet Units (Edit details for #APX-07 to #APX-30 as you upload truck7.png – truck30.png)
+    const fleetInventory = [
+      { id: 'APX-01', img: 'TruckImage/truck1.png', subtitle: '2020 Model • 6-Wheeler Tractor Head', title: 'HINO Tractor Pinoy Surplus', engine: 'Unspecified', color: 'White', condition: 'Yard Tested / Running', truckClass: '6-Wheeler Tractor', price: '₱950,000', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-02', img: 'TruckImage/truck2.png', subtitle: '2015 Model • 6-Wheeler Tractor Head', title: 'ISUZU Tractor', engine: 'Unspecified', color: 'Black / Off White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: '₱950,000', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-03', img: 'TruckImage/truck3.png', subtitle: '2016 Model • 6-Wheeler Tractor', title: 'ISUZU Tractor', engine: 'Unspecified', color: 'Black / Silver', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: '₱1,100,000', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-04', img: 'TruckImage/truck4.png', subtitle: '2010 Model • 10-Wheeler Tractor Head', title: 'MAN Tractor', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: '₱1,200,000', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-05', img: 'TruckImage/truck5.png', subtitle: '2017 Model • 10-Wheeler Wing Van', title: 'ISUZU Wingvan', engine: 'Unspecified', color: 'Blue / Green', condition: 'Clean Interior / Chassis', truckClass: '10-Wheeler Wing Van', price: '₱1,800,000', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-06', img: 'TruckImage/truck6.png', subtitle: '2020 Model • 10-Wheeler Wingvan', title: 'HOWO Wingvan', engine: 'Unspecified', color: 'White', condition: 'Long-Haul Tested', truckClass: '10-Wheeler Wingvan', price: '₱1,800,000', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-07', img: 'TruckImage/truck7.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-07 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-08', img: 'TruckImage/truck8.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-08 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-09', img: 'TruckImage/truck9.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-09 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-10', img: 'TruckImage/truck10.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-10 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-11', img: 'TruckImage/truck11.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-11 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-12', img: 'TruckImage/truck12.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-12 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-13', img: 'TruckImage/truck13.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-13 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-14', img: 'TruckImage/truck14.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-14 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-15', img: 'TruckImage/truck15.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-15 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-16', img: 'TruckImage/truck16.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-16 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-17', img: 'TruckImage/truck17.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-17 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-18', img: 'TruckImage/truck18.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-18 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-19', img: 'TruckImage/truck19.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-19 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-20', img: 'TruckImage/truck20.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-20 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-21', img: 'TruckImage/truck21.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-21 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-22', img: 'TruckImage/truck22.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-22 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-23', img: 'TruckImage/truck23.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-23 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-24', img: 'TruckImage/truck24.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-24 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-25', img: 'TruckImage/truck25.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-25 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-26', img: 'TruckImage/truck26.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-26 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-27', img: 'TruckImage/truck27.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-27 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] },
+      { id: 'APX-28', img: 'TruckImage/truck28.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-28 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Wing Van', price: 'Inquire Price', tags: ['10-wheeler', 'wingvan'] },
+      { id: 'APX-29', img: 'TruckImage/truck29.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-29 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '10-Wheeler Tractor', price: 'Inquire Price', tags: ['10-wheeler', 'tractor'] },
+      { id: 'APX-30', img: 'TruckImage/truck30.png', subtitle: 'Model Year • Configuration', title: 'Unit #APX-30 Truck', engine: 'Unspecified', color: 'White', condition: 'Yard Tested', truckClass: '6-Wheeler Tractor', price: 'Inquire Price', tags: ['6-wheeler', 'tractor'] }
+    ];
+
+    const BATCH_SIZE = 6; // Loads 2 rows (3 cards per row) at a time as user scrolls
+    let currentFilter = 'all';
+    let renderedCount = 0;
+
+    function getFilteredList() {
+      if (currentFilter === 'all') return fleetInventory;
+      return fleetInventory.filter(unit => unit.tags.includes(currentFilter));
+    }
+
+    function createCardHTML(unit) {
+      const safeInquiryLabel = `Unit #${unit.id} — ${unit.title}`.replace(/'/g, "\\'");
+      return `
+        <div class="unit-card bg-brand-card border rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="bg-[radial-gradient(circle_at_50%_60%,_#242424_0%,_#161616_75%)] border-b border-brand-border relative overflow-hidden">
+              <div class="absolute top-3.5 left-3.5 right-3.5 z-10 flex items-center justify-between pointer-events-none">
+                <span class="text-[11px] font-bold uppercase tracking-wider bg-brand-orange text-brand-black px-2.5 py-1 rounded shadow">Unit #${unit.id}</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider bg-brand-black/85 text-white px-2.5 py-1 rounded backdrop-blur-sm">OR/CR Verified</span>
+              </div>
+              <div class="w-full aspect-[4/5] pt-12 pb-4 px-4 flex items-center justify-center overflow-hidden">
+                <img src="${unit.img}" alt="Unit #${unit.id}" loading="lazy" class="truck-cutout w-full h-full object-contain object-center" />
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">${unit.subtitle}</div>
+              <h3 class="font-display text-2xl text-white uppercase">${unit.title}</h3>
+              <div class="grid grid-cols-2 gap-3 my-4 py-4 border-y border-brand-border text-xs">
+                <div>
+                  <span class="text-brand-muted block">Engine</span>
+                  <span class="text-white font-semibold">${unit.engine}</span>
+                </div>
+                <div>
+                  <span class="text-brand-muted block">Body Color</span>
+                  <span class="text-white font-semibold">${unit.color}</span>
+                </div>
+                <div>
+                  <span class="text-brand-muted block">Condition</span>
+                  <span class="text-white font-semibold">${unit.condition}</span>
+                </div>
+                <div>
+                  <span class="text-brand-muted block">Class</span>
+                  <span class="text-white font-semibold">${unit.truckClass}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs text-brand-muted uppercase tracking-wider">Asking Price</span>
+              <span class="font-display text-2xl text-white">${unit.price}</span>
+            </div>
+            <button onclick="openInquiryModal('${safeInquiryLabel}')" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-brand-black font-bold text-xs uppercase tracking-wider py-3.5 rounded-xl transition">
+              Inquire This Unit
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function loadNextBatch() {
+      const filtered = getFilteredList();
+      if (renderedCount >= filtered.length) {
+        updateScrollStatus(filtered.length);
+        return;
+      }
+
+      const grid = document.getElementById('units-grid');
+      const nextItems = filtered.slice(renderedCount, renderedCount + BATCH_SIZE);
+      const fragmentHTML = nextItems.map(createCardHTML).join('');
+      grid.insertAdjacentHTML('beforeend', fragmentHTML);
+
+      renderedCount += nextItems.length;
+      updateScrollStatus(filtered.length);
+    }
+
+    function updateScrollStatus(total) {
+      document.getElementById('inventory-counter').textContent = `Showing ${renderedCount} of ${total} units`;
+      const loader = document.getElementById('scroll-loader');
+      const endMsg = document.getElementById('scroll-end-msg');
+
+      if (renderedCount >= total) {
+        loader.classList.add('hidden');
+        endMsg.classList.remove('hidden');
+      } else {
+        loader.classList.remove('hidden');
+        endMsg.classList.add('hidden');
+      }
+    }
+
+    function setFilter(category, btn) {
+      currentFilter = category;
+      renderedCount = 0;
+      document.getElementById('units-grid').innerHTML = '';
+
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(b => {
+        b.classList.remove('bg-brand-orange', 'text-brand-black', 'font-bold');
+        b.classList.add('bg-brand-card', 'text-brand-muted', 'border', 'border-brand-border', 'font-semibold');
+      });
+
+      btn.classList.remove('bg-brand-card', 'text-brand-muted', 'border', 'border-brand-border', 'font-semibold');
+      btn.classList.add('bg-brand-orange', 'text-brand-black', 'font-bold');
+
+      loadNextBatch();
+    }
+
+    // Infinite Scroll Observer
+    const sentinel = document.getElementById('scroll-sentinel');
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting) {
+        loadNextBatch();
+      }
+    }, { rootMargin: '250px' });
+
+    observer.observe(sentinel);
+    loadNextBatch(); // Initial 6 units
+
+    // Modal Logic
+    function openInquiryModal(unitName) {
+      document.getElementById('modal-unit-title').textContent = unitName;
+      document.getElementById('modal-feedback').classList.add('hidden');
+      document.getElementById('inquiry-modal').classList.remove('hidden');
+    }
+
+    function closeInquiryModal() {
+      document.getElementById('inquiry-modal').classList.add('hidden');
+    }
+
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      document.getElementById('modal-feedback').classList.remove('hidden');
+      setTimeout(() => {
+        closeInquiryModal();
+        e.target.reset();
+      }, 1800);
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      document.getElementById('booking-feedback').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
